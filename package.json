@@ -1,0 +1,11 @@
+{
+  "name": "ai-segment",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix web run dev",
+    "build": "npm --prefix web run build",
+    "start": "npm --prefix web run start",
+    "lint": "npm --prefix web run lint",
+    "setup:env": "npm --prefix web run setup:env"
+  }
+}
